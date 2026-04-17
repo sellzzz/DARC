@@ -161,6 +161,11 @@ const featureCardData2 = [
         to: '/docs/Overview/',
     },
     {
+        title: 'Monitoring',
+        description: 'Preview the monitoring dashboard prototype for observing live operations and alerts.',
+        to: '/monitoring'
+    },
+    {
         title: 'Github',
         description: 'Darc\'s open and decentralized ecosystem empowers businesses with transparency, collaboration, and regulatory compliance.',
         to: 'https://github.com/project-darc/darc'
